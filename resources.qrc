@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/images">
+        <file alias="win.png">images/win.png</file>
+        <file alias="lose.png">images/lose.png</file>
+    </qresource>
+</RCC>
